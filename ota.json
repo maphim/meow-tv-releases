@@ -2,6 +2,6 @@
   "versionCode": 13,
   "versionName": "2.2.0",
   "apkUrl": "https://github.com/maphim/meow-tv-releases/releases/download/v2.2.0/app-v2.2.0.apk",
-  "notes": "Cỡ chữ 3 cấp, tương phản cao, kênh yêu thích, dải ngang logo nền trong suốt, kênh trước, tự phát kênh cuối, hẹn giờ tắt, giảm chuyển động, chế độ đơn giản, nhập số + chỉ mục A-Z. Idle 0 frame, D-pad jank PASS, APK 2.1MB.",
+  "notes": "Cỡ chữ 3 cấp, tương phản cao, kênh yêu thích, dải ngang logo nền trong suốt, kênh trước, tự phát kênh cuối, hẹn giờ tắt, giảm chuyển động, chế độ đơn giản, nhập số + chỉ mục A-Z scroll. Overlay thống nhất + QualityBadge. Accent tím brand. Idle 0 frame, jank PASS, APK 2.2MB.",
   "minVersionCode": 7
 }
