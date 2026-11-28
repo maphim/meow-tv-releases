@@ -1,6 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1.2",
-  "apkUrl": "https://github.com/maphim/meow-tv-releases/releases/download/v2.1.2/app-v2.1.2.apk",
-  "notes": "Meow TV 2.1.2: bảng thông tin làm lại thành 2 cột thẳng lề (label trái, value trái), tên codec dễ đọc (H.264/H.265/AV1, AAC/AC-3/Opus), bitrate có dấu phân cách nghìn, có đường kẻ ngăn và nhãn TÍN HIỆU."
+  "versionCode": 13,
+  "versionName": "2.2.0",
+  "apkUrl": "https://github.com/maphim/meow-tv-releases/releases/download/v2.2.0/app-v2.2.0.apk",
+  "notes": "Cỡ chữ 3 cấp, tương phản cao, kênh yêu thích, dải ngang logo nền trong suốt, kênh trước, tự phát kênh cuối, hẹn giờ tắt, giảm chuyển động, chế độ đơn giản, nhập số + chỉ mục A-Z. Idle 0 frame, D-pad jank PASS, APK 2.1MB.",
+  "minVersionCode": 7
 }
