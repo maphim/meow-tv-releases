@@ -1,7 +1,1 @@
-{
-  "versionCode": 13,
-  "versionName": "2.2.0",
-  "apkUrl": "https://github.com/maphim/meow-tv-releases/releases/download/v2.2.0/app-v2.2.0.apk",
-  "notes": "Cỡ chữ 3 cấp, tương phản cao, kênh yêu thích, dải ngang logo nền trong suốt, kênh trước, tự phát kênh cuối, hẹn giờ tắt, giảm chuyển động, chế độ đơn giản, nhập số + chỉ mục A-Z scroll. Overlay thống nhất + QualityBadge. Accent tím brand. Idle 0 frame, jank PASS, APK 2.4MB. EPG parser (POC) sẵn sàng cho lịch phát VTV1-5.",
-  "minVersionCode": 7
-}
+{"versionCode":14,"versionName":"2.3.0","apkUrl":"https://github.com/maphim/meow-tv-releases/releases/download/v2.3.0/app-release.apk","notes":"Fix crash EpgViewModel khi mở app. EPG VTV1-5 (5 kênh, 167 programme) tải + cache 12h. Overlay thông tin thống nhất + QualityBadge. Nguồn mặc định iptv-org vn.m3u, fallback vietng228. Idle 0 frame.","minVersionCode":7}
