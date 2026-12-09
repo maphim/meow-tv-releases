@@ -1,7 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4.0",
-  "apkUrl": "https://github.com/maphim/meow-tv-releases/releases/download/v2.4.0/app-release.apk",
-  "notes": "EPG sống: nguồn epgshare01 VN1 (dự phòng epg.pw), cache 6h, parser đúng offset múi giờ. Thẻ kênh hiện đang phát/tiếp theo, màn Lịch phát (chip trên thanh công cụ, D-pad, OK phát). Khớp kênh 3 tầng: 101/191 kênh có lịch (trước 5/172). Nhãn tự chuyển khi hết chương trình, idle 0 frame.",
-  "minVersionCode": 7
+  "versionCode": 16,
+  "versionName": "2.5.0",
+  "apkUrl": "https://github.com/maphim/meow-tv-releases/releases/download/v2.5.0/app-release.apk",
+  "notes": "Giao diện mới A · Live (3 màu + 0,5): lưới kênh có badge LIVE, giờ + còn N phút, thanh tiến trình; Lịch phát timeline 4 giờ có vạch bây giờ và ◀ ▶ xem giờ khác."
 }
