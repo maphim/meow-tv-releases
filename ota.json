@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "2.7.1",
-  "apkUrl": "https://github.com/maphim/meow-tv-releases/releases/download/v2.7.1/app-release.apk",
-  "notes": "Sửa điều hướng remote: tới nút Lịch phát không bị kẹt ô tìm kiếm, thêm phím GUIDE, Lịch phát focus đúng kênh đang xem, Cài đặt focus đúng nút đang chọn."
+  "versionCode": 20,
+  "versionName": "2.8.0",
+  "apkUrl": "https://github.com/maphim/meow-tv-releases/releases/download/v2.8.0/app-release.apk",
+  "notes": "Giao diện nâng cấp theo team review (88/100): focus rõ, tương phản AA, thẻ kênh đều hàng, OSD gọn + INFO chi tiết, phím GUIDE mở Lịch phát."
 }
