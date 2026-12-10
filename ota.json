@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "2.8.0",
-  "apkUrl": "https://github.com/maphim/meow-tv-releases/releases/download/v2.8.0/app-release.apk",
-  "notes": "Giao diện nâng cấp theo team review (88/100): focus rõ, tương phản AA, thẻ kênh đều hàng, OSD gọn + INFO chi tiết, phím GUIDE mở Lịch phát."
+  "versionCode": 21,
+  "versionName": "2.8.1",
+  "apkUrl": "https://github.com/maphim/meow-tv-releases/releases/download/v2.8.1/app-release.apk",
+  "notes": "Trả màn hình thông tin về tràn màn như bản trước (không hộp kính), giữ chương trình đang phát + tiến trình và INFO chi tiết."
 }
