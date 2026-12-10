@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "2.8.5",
-  "apkUrl": "https://github.com/maphim/meow-tv-releases/releases/download/v2.8.5/app-release.apk",
-  "notes": "Sửa giờ hiển thị lịch phát lệch 7 tiếng; hiện lại chương trình ngắn trên TV 720p."
+  "versionCode": 26,
+  "versionName": "2.8.6",
+  "apkUrl": "https://github.com/maphim/meow-tv-releases/releases/download/v2.8.6/app-release.apk",
+  "notes": "Lịch VTV1-VTV10 lấy từ vtv.vn chính thức (tự host + cron cập nhật), khớp phát sóng thật; giờ hiển thị theo giờ Việt Nam."
 }
