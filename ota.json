@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "2.5.0",
-  "apkUrl": "https://github.com/maphim/meow-tv-releases/releases/download/v2.5.0/app-release.apk",
-  "notes": "Giao diện mới A · Live (3 màu + 0,5): lưới kênh có badge LIVE, giờ + còn N phút, thanh tiến trình; Lịch phát timeline 4 giờ có vạch bây giờ và ◀ ▶ xem giờ khác."
+  "versionCode": 17,
+  "versionName": "2.6.0",
+  "apkUrl": "https://github.com/maphim/meow-tv-releases/releases/download/v2.6.0/app-release.apk",
+  "notes": "Kênh luôn phát (tự chuyển nguồn dự phòng cùng kênh khi hỏng) + nền TV phẳng hết nhiễu; Làm mới tải lại cả lịch phát; lỗi hiện tiếng Việt dễ hiểu."
 }
