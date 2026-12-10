@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "2.8.2",
-  "apkUrl": "https://github.com/maphim/meow-tv-releases/releases/download/v2.8.2/app-release.apk",
-  "notes": "Khôi phục màn hình thông tin đầy đủ như bản cũ (tràn màn), giữ dòng chương trình đang phát và tiến trình."
+  "versionCode": 23,
+  "versionName": "2.8.3",
+  "apkUrl": "https://github.com/maphim/meow-tv-releases/releases/download/v2.8.3/app-release.apk",
+  "notes": "Footer gợi ý phím kiểu nút bấm (keycap + nhãn chữ); badge chất lượng trung tính."
 }
