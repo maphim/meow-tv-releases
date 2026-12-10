@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "2.8.3",
-  "apkUrl": "https://github.com/maphim/meow-tv-releases/releases/download/v2.8.3/app-release.apk",
-  "notes": "Footer gợi ý phím kiểu nút bấm (keycap + nhãn chữ); badge chất lượng trung tính."
+  "versionCode": 24,
+  "versionName": "2.8.4",
+  "apkUrl": "https://github.com/maphim/meow-tv-releases/releases/download/v2.8.4/app-release.apk",
+  "notes": "Chế-độ đơn giản: strip ưu tiên kênh yêu thích; nút LAST nhớ kênh trước qua lần mở app sau."
 }
