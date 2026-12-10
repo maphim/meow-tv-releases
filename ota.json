@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "2.8.4",
-  "apkUrl": "https://github.com/maphim/meow-tv-releases/releases/download/v2.8.4/app-release.apk",
-  "notes": "Chế-độ đơn giản: strip ưu tiên kênh yêu thích; nút LAST nhớ kênh trước qua lần mở app sau."
+  "versionCode": 25,
+  "versionName": "2.8.5",
+  "apkUrl": "https://github.com/maphim/meow-tv-releases/releases/download/v2.8.5/app-release.apk",
+  "notes": "Sửa giờ hiển thị lịch phát lệch 7 tiếng; hiện lại chương trình ngắn trên TV 720p."
 }
